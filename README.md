@@ -1,4 +1,4 @@
-#TalentShow Voting Contract
+# TalentShow Voting Contract
 
 ## Overview
 A decentralized voting system for talent show competitions built in Solidity. Supports weighted voting where judges carry more vote weight than the audience. Handles ties, multiple winners and full voting lifecycle management.
